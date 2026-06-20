@@ -28,5 +28,12 @@
       "email": "correo-mal"
     },
     "esperado": "Debe mostrar error de correo"
+  },
+  {
+    "caso": "Nombre con números",
+    "datos": {
+      "fullName": "Ana123"
+    },
+    "esperado": "Debe mostrar error de nombre"
   }
 ]

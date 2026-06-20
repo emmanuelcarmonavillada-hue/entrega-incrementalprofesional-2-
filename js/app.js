@@ -148,6 +148,10 @@ function validateRegistration(data) {
     errors.fullName = "Escribe un nombre válido de mínimo 3 caracteres.";
   }
 
+  if (/\d/.test(data.fullName)) {
+    errors.fullName = "El nombre no debe contener números.";
+  }
+
   if (!Number.isInteger(data.age) || data.age < 13 || data.age > 100) {
     errors.age = "La edad debe ser un número entre 13 y 100.";
   }
@@ -570,7 +574,7 @@ function fillValidExample() {
 
 function fillInvalidExample() {
   const example = {
-    fullName: "A",
+    fullName: "Ana123",
     age: 11,
     phone: "abc123",
     email: "correo-invalido",
@@ -714,6 +718,11 @@ function runValidationTests() {
     {
       name: "Rechaza nombre demasiado corto",
       data: { ...validData, fullName: "A" },
+      expected: false,
+    },
+    {
+      name: "Rechaza nombre con números",
+      data: { ...validData, fullName: "Ana123" },
       expected: false,
     },
     {

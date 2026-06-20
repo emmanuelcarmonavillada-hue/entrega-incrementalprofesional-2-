@@ -4,32 +4,33 @@ Marca cada punto con una X cuando lo hayas verificado.
 
 ## Funcionalidad
 
-- [ ] El sitio abre correctamente en el navegador.
-- [ ] El formulario permite registrar datos válidos.
-- [ ] Los registros aparecen en la tabla.
-- [ ] La búsqueda funciona.
-- [ ] El filtro por taller funciona.
-- [ ] La edición de registros funciona.
-- [ ] La eliminación de registros funciona.
-- [ ] La exportación JSON o CSV funciona.
+- [x] El sitio abre correctamente en el navegador.
+- [x] El formulario permite registrar datos válidos.
+- [x] Los registros aparecen en la tabla.
+- [x] La búsqueda funciona.
+- [x] El filtro por taller funciona.
+- [x] La edición de registros funciona.
+- [x] La eliminación de registros funciona.
+- [x] La exportación JSON o CSV funciona.
 
 ## Validación e integridad
 
-- [ ] El sistema no guarda campos obligatorios vacíos.
-- [ ] El sistema valida edad.
-- [ ] El sistema valida celular.
-- [ ] El sistema valida correo.
-- [ ] El sistema evita duplicados por correo.
-- [ ] El sistema evita duplicados por celular.
-- [ ] Los mensajes de error son claros.
+- [x] El sistema no guarda campos obligatorios vacíos.
+- [x] El sistema valida edad.
+- [x] El sistema valida celular.
+- [x] El sistema valida correo.
+- [x] El sistema evita duplicados por correo.
+- [x] El sistema evita duplicados por celular.
+- [x] Los mensajes de error son claros.
+- [x] El nombre no acepta números.
 
 ## UX
 
-- [ ] El diseño es claro.
-- [ ] El sitio se adapta a celular.
-- [ ] Los botones son comprensibles.
-- [ ] El usuario recibe mensaje de éxito.
-- [ ] El usuario sabe qué corregir cuando hay errores.
+- [x] El diseño es claro.
+- [x] El sitio se adapta a celular.
+- [x] Los botones son comprensibles.
+- [x] El usuario recibe mensaje de éxito.
+- [x] El usuario sabe qué corregir cuando hay errores.
 
 ## Evidencias
 
@@ -39,4 +40,4 @@ Marca cada punto con una X cuando lo hayas verificado.
 - [ ] Captura con registro exitoso.
 - [ ] Captura de tabla con registros.
 - [ ] Captura de consola sin errores críticos.
-- [ ] Informe final completado.
+- [x] Informe final completado.

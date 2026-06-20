@@ -64,3 +64,7 @@ Escribe tu mejora aquí.
 ```
 
 Ejemplo: agregué una validación para que el nombre no acepte números.
+
+## Mejora incremental realizada en esta versión
+
+Se agregó una validación para que el campo **Nombre completo** no acepte números. Con esto se refuerza la integridad de los datos y se mejora la calidad de los registros antes de guardarlos.
